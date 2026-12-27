@@ -62,3 +62,4 @@ Set your camera layer and frame rate on the very first file you open, and leave 
 Pencil2D is an open-source project developed by its own contributors. Pencil2d Animation Portable is a self-contained Windows package and is not affiliated with or endorsed by the Pencil2D project. File formats and behavior may shift between versions.
 
 <!-- m:46ccdf6f16 -->
+
